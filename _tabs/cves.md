@@ -15,6 +15,12 @@ standalone_cves:
     date: "2024-10-31"
     cvss:
       "3.1": "8.8"
+
+  CVE-2026-41161:
+    date: "2026-05-08"
+    cvss:
+      "4.0": "6.9"
+      #"3.1": "5.3" # Accurate, just suppressed
 ---
 
 {% assign sources = site.posts | map: "cves" | push: page.standalone_cves %}
