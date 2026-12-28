@@ -1,5 +1,6 @@
 ---
 title: Reserved CVEs
+browser_title: CVEs
 layout: page
 icon: fas fa-shield-halved
 order: 0
