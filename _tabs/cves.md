@@ -6,12 +6,6 @@ order: 0
 permalink: /cves/
 
 standalone_cves:
-  CVE-2026-30924:
-    date: "2026-03-19"
-    cvss: 
-      "3.1": "9.6"
-      "4.0": "9.0"
-
   CVE-2025-24891:
     date: "2025-01-31"
     cvss:
@@ -93,6 +87,8 @@ standalone_cves:
           {% endif %}
         </td>
         <td>
+          {% assign product = article.cves[id].product | strip %}
+          {% if product != empty %}[{{ product | escape }}] {% endif %}
           {{ article.title | default: "CVE.org ↗" | escape }}
         </td>
       </tr>
